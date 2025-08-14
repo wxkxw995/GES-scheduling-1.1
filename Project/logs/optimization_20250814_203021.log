@@ -1,0 +1,14 @@
+2025-08-14 20:30:22,000 - BilevelOptimization - INFO - geatpy version: 2.7.0
+2025-08-14 20:30:22,000 - BilevelOptimization - INFO - 开始执行重力储能系统双层优化程序...
+2025-08-14 20:30:22,000 - BilevelOptimization - INFO - 当前时间: 2025-08-14 20:30:22
+2025-08-14 20:30:22,000 - BilevelOptimization - INFO - 当前用户: kanghong625-prog
+2025-08-14 20:30:22,000 - BilevelOptimization - INFO - 加载数据...
+2025-08-14 20:30:22,440 - BilevelOptimization - INFO - 预处理数据（抽取每小时整点）...
+2025-08-14 20:30:22,440 - BilevelOptimization - INFO - 上层数据长度检查：wind=24, solar=24, load=24, price=24
+2025-08-14 20:30:22,441 - BilevelOptimization - INFO - 样例（前3个整点）：price=[0.341 0.341 0.341], load=[528.186875 512.31125  488.031875], wind=[143.1095 128.487  134.4825], solar=[0. 0. 0.]
+2025-08-14 20:30:22,441 - BilevelOptimization - INFO - 初始化优化器...
+2025-08-14 20:30:22,442 - BilevelOptimization - ERROR - 程序执行出错: type object 'SystemConfig' has no attribute 'OPTIMIZATION_PARAMS'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\wxk\重力储能\优化调度\实验\Project\main.py", line 115, in main
+    config=SystemConfig.OPTIMIZATION_PARAMS,
+AttributeError: type object 'SystemConfig' has no attribute 'OPTIMIZATION_PARAMS'
